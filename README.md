@@ -17,6 +17,8 @@ I built two versions. The public app maps questions to a small set of pandas ope
 | Project | What I wanted to find out |
 | --- | --- |
 | [Retail inventory planning](https://github.com/som-sys/Demand-Inventory-optimizer) | How much extra stock would a retailer need to reduce missed sales? I used Python to simulate reorder policies and Power BI to compare costs. |
+| [SQL retail analysis](https://github.com/som-sys/retail-sql-analysis) | Which January shoppers returned in February? I tracked cohorts using SQL window functions. |
+| [Retail data pipeline](https://github.com/som-sys/retail-data-pipeline) | What happens if the same file arrives twice? I tested retries and corrections before aggregating daily sales. |
 | [Churn and price prediction](https://github.com/som-sys/machine-learning-prediction-system) | How well does a model handle new records? I compared models using cross-validation and kept preprocessing inside each training fold. |
 | [Customer segmentation](https://github.com/som-sys/customer-segmentation-kmeans) | Which customer groups stand out? I used K-Means and compared group sizes and averages alongside silhouette scores. |
 
