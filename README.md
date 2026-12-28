@@ -2,6 +2,7 @@
 
 I like figuring out what people can learn from the data they already have. Lately I've been working with retail sales, looking at when to reorder stock and how customers shop.
 
-I also built a [CSV explorer](https://ai-data-analyst-rgew2zqyzzo5ngdx5mm3ze.streamlit.app/) for quick questions. It opens with sample data, so you can try “Which region had the highest total sales?” straight away.
+- [Demand Inventory Optimizer](https://github.com/som-sys/Demand-Inventory-optimizer) grew out of a question about a shop with 90 packs of tea left. Should it reorder today? I compared ordering policies in Python and used Power BI to show what each one would cost.
+- [AI Data Analyst](https://github.com/som-sys/ai-data-analyst) lets you ask Gemini questions about a spreadsheet and check the calculation behind each answer. Choose **Try sample sales** in the [live demo](https://ai-data-analyst-rgew2zqyzzo5ngdx5mm3ze.streamlit.app/) to give it a go.
 
 I'm looking for my first full-time role in Hyderabad. [Let's connect on LinkedIn](https://www.linkedin.com/in/soumya-sagar-panigrahi-68a976434).
